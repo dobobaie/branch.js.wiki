@@ -99,4 +99,33 @@ z = position z
 w = position w
 
 return $vector object
+-----------------
+
+Example :
+
+BRANCH.vector(0, 0); // Vector2 type
+BRANCH.vector(0, 0, 0); // Vector3 type
+BRANCH.vector(0, 0, 0, 0); // Vector4 type
+
+Stack of vector :
+BRANCH.vector(0, 0, 0).vector(0, 10, 0).vector(10, 0, 0); // 3 points of vector3 type
+
+```
+
+## Create a triangle
+```
+scene.triangle($vector, string (optional), bool (optional))
+scene.triangle(vector, id, forced)
+
+$vector = Needy 3 points of vector3 type
+Id = Id of the branch to get it later in your code
+Forced = Replaces the existing object
+
+return $mesh object ($mesh have $scene component)
+-------------------
+
+Exemple :
+
+scene.triangle(BRANCH.vector(0, 0, 0).vector(0, 10, 0).vector(10, 0, 0));
+
 ```
