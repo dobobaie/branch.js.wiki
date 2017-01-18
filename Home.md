@@ -126,6 +126,27 @@ return $mesh object ($mesh have $scene component)
 
 Exemple :
 
-scene.triangle(BRANCH.vector(0, 0, 0).vector(0, 10, 0).vector(10, 0, 0));
+ver obj = scene.triangle(BRANCH.vector(0, 0, 0).vector(0, 10, 0).vector(10, 0, 0));
+
+```
+
+## Renderer the scene
+```
+scene.render()
+
+OR
+
+obj.render()
+
+return $scene object
+-------------------
+
+Exemple :
+
+scene.render();
+
+OR
+
+obj.render();
 
 ```
